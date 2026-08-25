@@ -1,0 +1,9 @@
+@font-face {
+font-family: "BlackOpsOne";
+src: url(/app_one/static/src/fonts/BungeeSpice-Regular.ttf)
+}
+
+@font-face {
+font-family: "ProtestRiot";
+src: url(/app_one/static/src/fonts/ProtestRiot-Regular.ttf)
+}
