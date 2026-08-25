@@ -2,7 +2,7 @@
     'name': "app one",
     'author': "AHMED",
     'category': "",
-    'version': "17.0",
+    'version': "18.0",
     'depends': ['base', 'sale_management', 'account_accountant', 'mail', 'contacts'
                 ],
     'data': [
